@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecurePass - Smart Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="logo">
+        <div class="top-bar">
+            <div>
+                <h1>🔐 SecurePass</h1>
+                <p>Smart Password Generator</p>
+            </div>
+
+            <button id="themeToggle" class="theme-btn">
+                ☀️ Light
+            </button>
+        </div>
+    </div>
+
+    <div class="password-box">
+        <div class="password-box">
+            <input type="password" id="password"
+                   placeholder="Your password will appear here" readonly>
+
+            <button type="button" class="copy-btn" id="toggleBtn">Show</button>
+
+            <button type="button" class="copy-btn" id="copyBtn">Copy</button>
+        </div>
+    </div>
+
+    <div class="strength">
+        <div id="strengthText">Password Strength: Not generated</div>
+        <div class="strength-bar">
+            <div class="strength-fill" id="strengthFill"></div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h3>Password Length</h3>
+
+        <div class="length-row">
+            <span>Choose length</span>
+            <strong id="lengthValue">16</strong>
+        </div>
+
+        <input type="range" id="length" min="4" max="64" value="16">
+    </div>
+
+    <div class="section">
+        <h3>Character Options</h3>
+
+        <div class="options">
+            <label><input type="checkbox" id="uppercase" checked> Uppercase (A-Z)</label>
+            <label><input type="checkbox" id="lowercase" checked> Lowercase (a-z)</label>
+            <label><input type="checkbox" id="numbers" checked> Numbers (0-9)</label>
+            <label><input type="checkbox" id="symbols" checked> Symbols (!@#$)</label>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="options">
+            <label>
+                <input type="checkbox" id="excludeAmbiguous">
+                Exclude ambiguous characters
+            </label>
+        </div>
+    </div>
+
+    <div class="button-group">
+        <button class="generate-btn" id="generateBtn">
+            Generate Password
+        </button>
+
+        <button class="regenerate-btn" id="regenerateBtn">
+            ↻ Regenerate
+        </button>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
